@@ -5,6 +5,8 @@ use sqlx::{PgPool, postgres::PgPoolOptions};
 
 use crate::config::PostgresConfig;
 
+pub mod notifications;
+
 pub struct NotificationsDb {
     pool: PgPool,
 }
