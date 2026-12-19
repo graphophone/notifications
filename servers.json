@@ -1,0 +1,15 @@
+{
+    "Servers": {
+        "1": {
+            "Group": "Servers",
+            "Name": "notifications",
+            "Host": "postgres",
+            "Port": 5432,
+            "MaintenanceDB": "notifications_db",
+            "Username": "postgres",
+            "Password": "postgres123",
+            "SSLMode": "prefer",
+            "Favorite": true
+        }
+    }
+}

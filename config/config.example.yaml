@@ -1,0 +1,6 @@
+database:
+  host: postgres
+  port: 5432
+  username: postgres
+  password: postgres123
+  database: notifications_db
